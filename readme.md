@@ -414,6 +414,13 @@ This project is structured for academic group collaboration and modular developm
   - **Role:** Frontend Developer
   - **Responsibilities:** PyQt6 Desktop User Interface, Holographic HUD Interface Design, Dashboard Components & Layout, Activity Logs and UI Overlays, Frontend Integration with Core Modules
 
+ ## Speech Recognition & NLP Specialist
+ 
+ - **Tanushree Sangaonkar**
+    - **Role:** Speech Recognition & NLP            Specialist
+    - **Responsibilities:** Voice Input Processing, Speech Recognition Integration, Natural Language Understanding, User Command Interpretation, Voice Interaction Workflow & Integration with Gemini Live API.
+  
+
 ---
 
 ## 📄 License
